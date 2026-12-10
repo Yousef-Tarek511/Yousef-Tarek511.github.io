@@ -1,3 +1,4 @@
+```mermaid
 gantt
     title BaccaHub — DEPI Project Delivery Timeline (2026)
     dateFormat YYYY-MM-DD
@@ -15,3 +16,4 @@ gantt
     section Testing & Final Reports
     Manual QA Testing & Bug Resolution        :p8, 2026-11-26, 5d
     Documentation, Presentation & Infographic :p9, 2026-11-30, 5d
+```
